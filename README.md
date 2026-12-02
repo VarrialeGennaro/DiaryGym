@@ -23,5 +23,4 @@ Applicazione web per registrare gli allenamenti e visualizzare lo storico a sche
 - [x] Base server (`server.js`), configurazione (`package.json`, `.env`, `.gitignore`) e avvio Git
 - [x] Logica completa in `main.js` (lettura `.value`, creazione schede, reset del form)
 - [x] Tasto elimina scheda su ogni allenamento salvato
-- [x] Configurazione deploy su Vercel (`vercel.json`)
 - [ ] Collegamento dati e persistenza su database
