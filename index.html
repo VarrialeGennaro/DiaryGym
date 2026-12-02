@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diary Gym</title>
+    <link rel="stylesheet" href="/style.css" />
+    <script src="main.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="navbar">Diary Gym</div>
+    </header>
+    <main>
+      <div class="container">
+        <section class="main-form">
+          <h2>Nuovo Allenamento</h2>
+          <form id="workout-form">
+            <div class="form-group">
+              <label for="date">Data</label>
+              <input type="date" id="date" required />
+            </div>
+
+            <div class="form-group">
+              <label for="exercise">Esercizio</label>
+              <input
+                type="text"
+                id="exercise"
+                placeholder="Es. Panca Piana"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="weight">Peso (Kg)</label>
+              <input
+                type="number"
+                id="weight"
+                step="0.5"
+                placeholder="Es. 60Kg"
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="series">Serie</label>
+              <input type="number" id="series" placeholder="Es. 4" />
+            </div>
+
+            <div class="form-group">
+              <label for="reps">Ripetizioni</label>
+              <input type="number" id="reps" placeholder="Es. 8" />
+            </div>
+
+            <button type="submit">Salva Allenamento</button>
+          </form>
+        </section>
+
+        <section class="main-form">
+          <h2>Storico Allenamenti</h2>
+          <div id="workout-list">
+            <p class="empty-msg">Nessun allenamento salvato.</p>
+          </div>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>
